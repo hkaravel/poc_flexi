@@ -1,0 +1,17 @@
+(function(){
+  window['optimizely'] = window['optimizely'] || [];
+  window['optimizely'].push(['activateGeoDelayedExperiments', {
+    'location':{
+      'city': "LABÈGE",
+      'continent': "EU",
+      'country': "FR",
+      'region': "OCC",
+      'dma': ""
+    },
+    'ip':"141.0.201.178"
+  }]);
+})
+
+()
+
+;
