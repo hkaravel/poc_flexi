@@ -1,0 +1,18 @@
+﻿let _AndroidDevice = navigator.userAgent.includes('Android');
+var metaViewport = document.getElementsByName('viewport')[0];
+var viewport_set = function () {
+    var viewportContent = metaViewport.getAttribute(`content`);
+    if (_AndroidDevice) {
+        if (viewportContent.includes('initial-scale=1.001')) {
+            viewportContent = viewportContent.replace('initial-scale=1.001', 'initial-scale=1');
+        } else {
+            viewportContent = viewportContent.replace('initial-scale=1', 'initial-scale=1.001');
+        }
+        metaViewport.setAttribute(`content`, viewportContent);
+    }
+}
+
+viewport_set();
+window.onresize = function () {
+    viewport_set();
+}

@@ -1,0 +1,335 @@
+html, body {
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+    font-family: "Nexa","trebuchet ms",sans-serif;
+}
+
+@font-face {
+    font-family: "Nexa";
+    font-style: normal;
+    font-weight: normal;
+    font-stretch: normal;
+    src: url('font/nexa_regular-webfont.woff') format("woff"), url('font/nexa_regular-webfont.ttf') format("truetype"), url('font/nexa_regular-webfont.svg') format("svg");
+}
+
+@font-face {
+    font-family: "Nexa";
+    font-style: normal;
+    font-weight: bold;
+    font-stretch: normal;
+    src: url('font/nexa_xbold-webfont.woff') format("woff"), url('font/nexa_xbold-webfont.ttf') format("truetype"), url('font/nexa_xbold-webfont.svg') format("svg");
+}
+
+@font-face {
+    font-family: "transavicon";
+    font-style: normal;
+    font-weight: normal;
+    src: url('font/transavicon.eot') format("embedded-opentype"), url('font/transavicon.woff') format("woff"), url('font/transavicon.ttf') format("truetype");
+}
+
+p, table, td, button {
+    font-family: "Nexa","trebuchet ms", sans-serif;
+    border-spacing: 0px;
+    -webkit-margin-before: 0em;
+    -webkit-margin-after: 0em;
+}
+
+.header {
+    width: 100%;
+    margin: auto;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 .3125em .625em 0 rgba(0,0,0,.15);
+    z-index: 20;
+    position: relative;
+}
+
+form {
+    margin-top: 22px;
+}
+
+.mainheader {
+    height: 3.25em;
+}
+
+.footer {
+    background-color: #f7f7f7;
+    width: 100%;
+    text-align: right;
+    padding: 20px;
+}
+
+.heading1 {
+    color: #2800a0;
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 22px;
+}
+
+.booknum {
+    color: #606060;
+    font-weight: normal;
+}
+
+a {
+    color: #be0f34;
+    text-decoration: underline;
+}
+
+.bodytext {
+    background-color: #fff;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.footer p {
+    font-size: 9px;
+}
+
+p {
+    font-family: "Nexa","trebuchet ms",sans-serif;
+    font-size: 14px;
+    color: #606060;
+    margin: 16px 0px 22px 0px;
+}
+
+.PinPnrTable {
+    font-family: "Nexa","trebuchet ms",sans-serif;
+    font-size: 14px;
+    color: #4f4f4f;
+    padding: 0 0 20px 0;
+}
+
+table.PinPnrTable td {
+    padding-bottom: 10px;
+}
+
+.underline {
+    margin: 0px 32px 0px 32px;
+    border-top: 1px solid #E3E5E5;
+}
+
+.footerunderline {
+    width: 800px;
+    margin: auto;
+    border-top: 1px solid #E3E5E5;
+}
+
+.heading {
+    font-family: "Nexa","trebuchet ms",sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #202020;
+}
+
+.tablestyle {
+    width: 100%;
+    font-family: "Nexa","trebuchet ms",sans-serif;
+    font-size: 14px;
+    border-left: 1px solid #d0d0d0;
+    color: black;
+    border-right: 1px solid #d0d0d0;
+    border-top: 1px solid #d0d0d0;
+    border-radius: 12px;
+    overflow: hidden;
+    display: table-cell;
+}
+
+    .tablestyle td {
+        border-bottom: 1px solid #d0d0d0;
+        border-top: none;
+        border-right: none;
+        padding: 16px;
+        font-size: 16px;
+    }
+
+.tablestyleheading {
+    height: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 13px 13px 13px 13px;
+    background-color: #00d66c;
+    border-radius: 12px;
+}
+
+.elementOutline, .elementAccept {
+    margin: 0px 32px 0px 32px;
+}
+
+.mainTD {
+    padding: 0px;
+}
+
+.button {
+    -moz-appearance: none;
+    border: 0 none;
+    border-radius: 1.25em;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0.4375em 1.5em 0.5625em;
+    position: relative;
+    text-decoration: none !important;
+    transition: background-color 0.2s linear 0s;
+    font-size: 100%;
+}
+
+.button-primary, .button-primary:hover, .button-primary:active, .button-primary:visited {
+    color: rgb(255, 255, 255) !important;
+    margin-top: 0px;
+    margin-bottom: 31px;
+}
+
+    .button-primary:hover, .button-primary:focus {
+        background-color: rgb(255, 101, 142);
+    }
+
+
+
+
+.icon-font, .button-icon::before {
+    position: relative;
+    font-family: transavicon;
+    font-weight: normal;
+    vertical-align: middle;
+    line-height: 0;
+    transform-origin: left center 0px;
+}
+
+.panel_section-button-container .button {
+    vertical-align: top;
+}
+
+.button-primary, .button-primary:hover, .button-primary:active, .button-primary:visited {
+    color: rgb(255, 255, 255) !important;
+}
+
+.button-primary {
+    background-color: rgb(255, 50, 104);
+    box-shadow: 0 -0.1875em 0.0625em rgb(202, 43, 85) inset;
+}
+
+
+
+.icon-arrow-right::before {
+    content: "";
+}
+
+.button .icon-font {
+    font-family: "transavicon";
+    display: inline-block;
+    font-size: 1.25em;
+    font-weight: normal;
+    margin-left: 0.125em;
+    margin-right: 0.125em;
+}
+
+.mainDiv {
+    background-color: #f3e5d8;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    z-index: 0;
+}
+
+.heading-outline {
+    color: #00d66c;
+    font-family: "Nexa","trebuchet ms",sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 22px;
+    margin-bottom: 22px;
+}
+
+.heading-action {
+    color: #202020;
+    font-family: "Nexa","trebuchet ms",sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+table.tablestyle tr:first-child td {
+    color: white;
+}
+
+table.tablestyle td {
+    border-right: 1px solid #d0d0d0;
+}
+
+table.tablestyle td:last-child {
+    border-right: 0px;
+    }
+
+.heading-text {
+    width: 650px;
+}
+
+@media all and (max-width: 784px) {
+    h3.heading1 {
+        font-size: 22px;
+        margin-top: 16px;
+    }
+
+    .bodytext {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .tablestyle {
+        width: 100%;
+    }
+
+    .tablestyle td {
+       font-size: 16px;
+       padding: 10px 5px;
+        }
+
+    .mainTD {
+        padding-left: 16px;
+        padding-right: 16px;
+        width: 100%;
+    }
+
+    .heading-outline {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .elementOutline {
+        width: 100%;
+        margin: 0;
+    }
+
+    .elementAccept {
+        width: 100%;
+        margin: 0;
+    }
+
+    .header {
+        width: 100%;
+    }
+
+    html, body {
+        background-color: white;
+    }
+
+    .footer {
+        width: 100%;
+        padding: 20px 20px 20px 20px;
+    }
+
+    .button-primary, .button-primary:hover, .button-primary:active, .button-primary:visited {
+        margin-bottom: 16px;
+    }
+
+    .heading-text {
+        width: 100%;
+    }
+
+     .underline{
+    margin:auto;
+    }
+}
